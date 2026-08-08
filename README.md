@@ -297,13 +297,13 @@ This project is developed for educational and learning purposes.
 
 ## 👨‍💻 Author
 
-**Priyam Rai**  
-**Registration Number:** **IN26010700**  
+**Abhiudaya Pratap Singh**  
+**Registration Number:** **IN26010694**  
 **Program:** B.Tech in Computer Science & Engineering (AI &ML)  
 **University:** VIT Bhopal University  
 
-- **GitHub:** https://github.com/Priyam2773
-- **LinkedIn:** https://www.linkedin.com/in/priyam-rai-613470308/
+- **GitHub:** https://github.com/Abhi2005-abhi
+- **LinkedIn:** www.linkedin.com/in/abhiudayapratapsingh
 
 ---
 
